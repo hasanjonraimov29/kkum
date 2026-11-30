@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-11-30T01:31:09.714Z",
+  "updatedAt": "2026-11-30T10:55:58.394Z",
   "channel": "https://t.me/kkum_youu",
   "products": [
+    {
+      "id": 3155,
+      "images": [
+        "images/products/3155-0.jpg",
+        "images/products/3155-1.jpg"
+      ],
+      "category": "Лонгслив",
+      "categoryName": "Лонгслив",
+      "title": "tgme_widget_message_text js-message_text\" dir=\"auto\"> 🪽🔤🔤🔤🔤🦋 🖤Цена: 179.000 🖤Размеры: M-2XL 🖤Материал: хлопок Т",
+      "price": "179.000",
+      "oldPrice": "",
+      "sizes": "M-2XL 🖤Материал: хлопок Ташкент ✔️",
+      "freeShipping": false,
+      "link": "https://t.me/kkum_youu/3155"
+    },
     {
       "id": 3151,
       "images": [
