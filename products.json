@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-11-30T23:54:15.042Z",
+  "updatedAt": "2026-12-01T13:44:42.635Z",
   "channel": "https://t.me/kkum_youu",
   "products": [
+    {
+      "id": 3157,
+      "images": [
+        "images/products/3157-0.jpg",
+        "images/products/3157-1.jpg",
+        "images/products/3157-2.jpg"
+      ],
+      "category": "Толстовка",
+      "categoryName": "Толстовка",
+      "title": "tgme_widget_message_text js-message_text\" dir=\"auto\"> 🪽🔤🔤🔤🔤🦋 🖤Цена: 247/279.000 (с/без начеса) 🖤Размеры: S-2XL \ud83d",
+      "price": "247",
+      "oldPrice": "",
+      "sizes": "S-2XL 🖤Материал: хлопок Ташкент ✔️",
+      "freeShipping": false,
+      "link": "https://t.me/kkum_youu/3157"
+    },
     {
       "id": 3155,
       "images": [
