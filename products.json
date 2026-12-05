@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-12-05T00:30:43.284Z",
+  "updatedAt": "2026-12-05T08:42:56.445Z",
   "channel": "https://t.me/kkum_youu",
   "products": [
+    {
+      "id": 3162,
+      "images": [
+        "images/products/3162-0.jpg",
+        "images/products/3162-1.jpg",
+        "images/products/3162-2.jpg"
+      ],
+      "category": "Куртка",
+      "categoryName": "Куртка",
+      "title": "tgme_widget_message_text js-message_text\" dir=\"auto\"> 🪽🔤🔤🔤🔤🦋 🖤Цена: 369.000 🖤Размеры: S-3XL Ташкент ✔️ Доставка:",
+      "price": "369.000",
+      "oldPrice": "",
+      "sizes": "S-3XL Ташкент ✔️",
+      "freeShipping": false,
+      "link": "https://t.me/kkum_youu/3162"
+    },
     {
       "id": 3157,
       "images": [
@@ -3125,52 +3141,6 @@
       "sizes": "55*55 🖤Материал: хлопок Ташкент ✔️",
       "freeShipping": false,
       "link": "https://t.me/kkum_youu/2382"
-    },
-    {
-      "id": 2380,
-      "images": [
-        "images/products/2380-0.jpg",
-        "images/products/2380-1.jpg"
-      ],
-      "category": "Рубашка",
-      "categoryName": "Рубашки",
-      "title": "tgme_widget_message_text js-message_text\" dir=\"auto\"> 🪽🔤🔤🔤🔤🦋 🖤Цена: 139.000 🖤Размеры: ХS-XL 🖤Материал: хлопок +",
-      "price": "139.000",
-      "oldPrice": "",
-      "sizes": "ХS-XL 🖤Материал: хлопок + полиэстер Ташкент ✔️",
-      "freeShipping": false,
-      "link": "https://t.me/kkum_youu/2380"
-    },
-    {
-      "id": 2377,
-      "images": [
-        "images/products/2377-0.jpg",
-        "images/products/2377-1.jpg",
-        "images/products/2377-2.jpg"
-      ],
-      "category": "Джинсы",
-      "categoryName": "Джинсы",
-      "title": "tgme_widget_message_text js-message_text\" dir=\"auto\"> 🪽🔤🔤🔤🔤🦋 🖤Цена: 289.000 🖤Размеры: S-3XL 🖤Материал: джинсовк",
-      "price": "289.000",
-      "oldPrice": "",
-      "sizes": "S-3XL 🖤Материал: джинсовка Ташкент ✔️",
-      "freeShipping": false,
-      "link": "https://t.me/kkum_youu/2377"
-    },
-    {
-      "id": 2375,
-      "images": [
-        "images/products/2375-0.jpg",
-        "images/products/2375-1.jpg"
-      ],
-      "category": "Скимс",
-      "categoryName": "Скимс",
-      "title": "tgme_widget_message_text js-message_text\" dir=\"auto\"> 🪽🔤🔤🔤🔤🦋 🖤Цена: 89.000 🖤Размеры: S-XL 🖤Материал: хлопок + п",
-      "price": "89.000",
-      "oldPrice": "",
-      "sizes": "S-XL 🖤Материал: хлопок + полиэстер Ташкент ✔️",
-      "freeShipping": false,
-      "link": "https://t.me/kkum_youu/2375"
     }
   ]
 }
