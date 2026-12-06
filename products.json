@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-12-06T05:23:21.893Z",
+  "updatedAt": "2026-12-06T14:36:54.514Z",
   "channel": "https://t.me/kkum_youu",
   "products": [
+    {
+      "id": 3165,
+      "images": [
+        "images/products/3165-0.jpg",
+        "images/products/3165-1.jpg",
+        "images/products/3165-2.jpg"
+      ],
+      "category": "Жакет",
+      "categoryName": "Жакет",
+      "title": "tgme_widget_message_text js-message_text\" dir=\"auto\"> 🪽🔤🔤🔤🔤🦋 🖤Цена: 339.000 🖤Размеры: M-3XL Ташкент ✔️ Доставка:",
+      "price": "339.000",
+      "oldPrice": "",
+      "sizes": "M-3XL Ташкент ✔️",
+      "freeShipping": false,
+      "link": "https://t.me/kkum_youu/3165"
+    },
     {
       "id": 3162,
       "images": [
