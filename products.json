@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-08T03:57:17.505Z",
+  "updatedAt": "2026-12-08T15:11:55.011Z",
   "channel": "https://t.me/kkum_youu",
   "products": [
+    {
+      "id": 3169,
+      "images": [
+        "images/products/3169-0.jpg",
+        "images/products/3169-1.jpg"
+      ],
+      "category": "Свитер",
+      "categoryName": "Свитеры",
+      "title": "tgme_widget_message_text js-message_text\" dir=\"auto\"> 🪽🔤🔤🔤🔤🦋 🖤Цена: 179.00 🖤Размеры: S-XL Ташкент ✔️ Доставка: п",
+      "price": "179.00",
+      "oldPrice": "",
+      "sizes": "S-XL Ташкент ✔️",
+      "freeShipping": false,
+      "link": "https://t.me/kkum_youu/3169"
+    },
     {
       "id": 3168,
       "images": [
@@ -3106,71 +3121,6 @@
       "sizes": "55*55 🖤Материал: хлопок Ташкент ✔️",
       "freeShipping": false,
       "link": "https://t.me/kkum_youu/2395"
-    },
-    {
-      "id": 2393,
-      "images": [
-        "images/products/2393-0.jpg",
-        "images/products/2393-1.jpg"
-      ],
-      "category": "Сумка",
-      "categoryName": "Сумки",
-      "title": "tgme_widget_message_text js-message_text\" dir=\"auto\"> 🪽🔤🔤🔤🔤🦋 🖤Цена: 169.000 🖤Материал: кожа Ташкент ✔️ Доставка:",
-      "price": "169.000",
-      "oldPrice": "",
-      "sizes": "",
-      "freeShipping": false,
-      "link": "https://t.me/kkum_youu/2393"
-    },
-    {
-      "id": 2389,
-      "images": [
-        "images/products/2389-0.jpg",
-        "images/products/2389-1.jpg",
-        "images/products/2389-2.jpg",
-        "images/products/2389-3.jpg"
-      ],
-      "category": "Футболка",
-      "categoryName": "Футболки",
-      "title": "tgme_widget_message_text js-message_text\" dir=\"auto\"> 🪽🔤🔤🔤🔤🦋 🖤Цена: 169.000 🖤Размеры: S-3XL 🖤Материал: хлопок +",
-      "price": "169.000",
-      "oldPrice": "",
-      "sizes": "S-3XL 🖤Материал: хлопок + полиэстер Ташкент ✔️",
-      "freeShipping": false,
-      "link": "https://t.me/kkum_youu/2389"
-    },
-    {
-      "id": 2386,
-      "images": [
-        "images/products/2386-0.jpg",
-        "images/products/2386-1.jpg",
-        "images/products/2386-2.jpg"
-      ],
-      "category": "Кепка",
-      "categoryName": "Кепки",
-      "title": "tgme_widget_message_text js-message_text\" dir=\"auto\"> 🪽🔤🔤🔤🔤🦋 🖤Цена: 79.000 🖤Размеры: стандарт 🖤Материал: хлопок",
-      "price": "79.000",
-      "oldPrice": "",
-      "sizes": "стандарт 🖤Материал: хлопок Ташкент ✔️",
-      "freeShipping": false,
-      "link": "https://t.me/kkum_youu/2386"
-    },
-    {
-      "id": 2382,
-      "images": [
-        "images/products/2382-0.jpg",
-        "images/products/2382-1.jpg",
-        "images/products/2382-2.jpg",
-        "images/products/2382-3.jpg"
-      ],
-      "category": "Бандана",
-      "categoryName": "Бандана",
-      "title": "tgme_widget_message_text js-message_text\" dir=\"auto\"> 🪽🔤🔤🔤🔤🦋 🖤Цена: 49.000 🖤Размеры: 55*55 🖤Материал: хлопок Та",
-      "price": "49.000",
-      "oldPrice": "",
-      "sizes": "55*55 🖤Материал: хлопок Ташкент ✔️",
-      "freeShipping": false,
-      "link": "https://t.me/kkum_youu/2382"
     }
   ]
 }
