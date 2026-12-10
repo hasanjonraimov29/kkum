@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-10T04:23:26.906Z",
+  "updatedAt": "2026-12-10T19:58:43.408Z",
   "channel": "https://t.me/kkum_youu",
   "products": [
+    {
+      "id": 3173,
+      "images": [
+        "images/products/3173-0.jpg",
+        "images/products/3173-1.jpg"
+      ],
+      "category": "Шапка",
+      "categoryName": "Шапка",
+      "title": "tgme_widget_message_text js-message_text\" dir=\"auto\"> 🪽🔤🔤🔤🔤🦋 🖤Цена: 79.000 Ташкент ✔️ Доставка: по всему Узбекист",
+      "price": "79.000",
+      "oldPrice": "",
+      "sizes": "",
+      "freeShipping": false,
+      "link": "https://t.me/kkum_youu/3173"
+    },
     {
       "id": 3171,
       "images": [
