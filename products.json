@@ -1,7 +1,26 @@
 {
-  "updatedAt": "2026-12-10T19:58:43.408Z",
+  "updatedAt": "2026-12-11T10:00:49.066Z",
   "channel": "https://t.me/kkum_youu",
   "products": [
+    {
+      "id": 3175,
+      "images": [
+        "images/products/3175-0.jpg",
+        "images/products/3175-1.jpg",
+        "images/products/3175-2.jpg",
+        "images/products/3175-3.jpg",
+        "images/products/3175-4.jpg",
+        "images/products/3175-5.jpg"
+      ],
+      "category": "Шарф",
+      "categoryName": "Шарф",
+      "title": "tgme_widget_message_text js-message_text\" dir=\"auto\"> 🪽🔤🔤🔤🔤🦋 🖤Цена: 99.000 🖤Размеры: 180*28 см Ташкент ✔️ Достав",
+      "price": "99.000",
+      "oldPrice": "",
+      "sizes": "180*28 см Ташкент ✔️",
+      "freeShipping": false,
+      "link": "https://t.me/kkum_youu/3175"
+    },
     {
       "id": 3173,
       "images": [
