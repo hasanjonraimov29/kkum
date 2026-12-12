@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-12-12T03:10:04.620Z",
+  "updatedAt": "2026-12-12T18:43:08.812Z",
   "channel": "https://t.me/kkum_youu",
   "products": [
+    {
+      "id": 3181,
+      "images": [
+        "images/products/3181-0.jpg",
+        "images/products/3181-1.jpg",
+        "images/products/3181-2.jpg"
+      ],
+      "category": "Куртка",
+      "categoryName": "Куртка",
+      "title": "tgme_widget_message_text js-message_text\" dir=\"auto\"> 🪽🔤🔤🔤🔤🦋 🖤Цена: 359.000 🖤Размеры: S-XL Ташкент ✔️ Доставка:",
+      "price": "359.000",
+      "oldPrice": "",
+      "sizes": "S-XL Ташкент ✔️",
+      "freeShipping": false,
+      "link": "https://t.me/kkum_youu/3181"
+    },
     {
       "id": 3175,
       "images": [
