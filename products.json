@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-12-12T18:43:08.812Z",
+  "updatedAt": "2026-12-13T07:51:16.760Z",
   "channel": "https://t.me/kkum_youu",
   "products": [
+    {
+      "id": 3184,
+      "images": [
+        "images/products/3184-0.jpg",
+        "images/products/3184-1.jpg",
+        "images/products/3184-2.jpg"
+      ],
+      "category": "Свитер",
+      "categoryName": "Свитеры",
+      "title": "tgme_widget_message_text js-message_text\" dir=\"auto\"> 🪽🔤🔤🔤🔤🦋 🖤Цена: 239.000 🖤Размеры: М-3XL 🖤Материал: хлопок Т",
+      "price": "239.000",
+      "oldPrice": "",
+      "sizes": "М-3XL 🖤Материал: хлопок Ташкент ✔️",
+      "freeShipping": false,
+      "link": "https://t.me/kkum_youu/3184"
+    },
     {
       "id": 3181,
       "images": [
@@ -3152,40 +3168,6 @@
       "sizes": "S-3XL 🖤Материал: джинсовка Ташкент ✔️",
       "freeShipping": false,
       "link": "https://t.me/kkum_youu/2403"
-    },
-    {
-      "id": 2399,
-      "images": [
-        "images/products/2399-0.jpg",
-        "images/products/2399-1.jpg",
-        "images/products/2399-2.jpg",
-        "images/products/2399-3.jpg"
-      ],
-      "category": "Футболка",
-      "categoryName": "Футболки",
-      "title": "tgme_widget_message_text js-message_text\" dir=\"auto\"> 🪽🔤🔤🔤🔤🦋 🖤Цена: 129.000 🖤Размеры: М-3XL 🖤Материал: хлопок +",
-      "price": "129.000",
-      "oldPrice": "",
-      "sizes": "М-3XL 🖤Материал: хлопок + полиэстер Ташкент ✔️",
-      "freeShipping": false,
-      "link": "https://t.me/kkum_youu/2399"
-    },
-    {
-      "id": 2395,
-      "images": [
-        "images/products/2395-0.jpg",
-        "images/products/2395-1.jpg",
-        "images/products/2395-2.jpg",
-        "images/products/2395-3.jpg"
-      ],
-      "category": "Бандана",
-      "categoryName": "Бандана",
-      "title": "tgme_widget_message_text js-message_text\" dir=\"auto\"> 🪽🔤🔤🔤🔤🦋 🖤Цена: 44.000 🖤Размеры: 55*55 🖤Материал: хлопок Та",
-      "price": "44.000",
-      "oldPrice": "",
-      "sizes": "55*55 🖤Материал: хлопок Ташкент ✔️",
-      "freeShipping": false,
-      "link": "https://t.me/kkum_youu/2395"
     }
   ]
 }
