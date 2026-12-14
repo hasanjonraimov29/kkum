@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-13T23:25:53.315Z",
+  "updatedAt": "2026-12-14T10:55:39.752Z",
   "channel": "https://t.me/kkum_youu",
   "products": [
+    {
+      "id": 3187,
+      "images": [
+        "images/products/3187-0.jpg",
+        "images/products/3187-1.jpg"
+      ],
+      "category": "Шарф",
+      "categoryName": "Шарф",
+      "title": "tgme_widget_message_text js-message_text\" dir=\"auto\"> 🪽🔤🔤🔤🔤🦋 🖤Цена: 119.000 🖤Размеры: 200*50 см Ташкент ✔️ Доста",
+      "price": "119.000",
+      "oldPrice": "",
+      "sizes": "200*50 см Ташкент ✔️",
+      "freeShipping": false,
+      "link": "https://t.me/kkum_youu/3187"
+    },
     {
       "id": 3184,
       "images": [
