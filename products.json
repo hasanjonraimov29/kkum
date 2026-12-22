@@ -1,7 +1,27 @@
 {
-  "updatedAt": "2026-12-22T04:02:29.371Z",
+  "updatedAt": "2026-12-22T11:55:56.892Z",
   "channel": "https://t.me/kkum_youu",
   "products": [
+    {
+      "id": 3189,
+      "images": [
+        "images/products/3189-0.jpg",
+        "images/products/3189-1.jpg",
+        "images/products/3189-2.jpg",
+        "images/products/3189-3.jpg",
+        "images/products/3189-4.jpg",
+        "images/products/3189-5.jpg",
+        "images/products/3189-6.jpg"
+      ],
+      "category": "Куртка",
+      "categoryName": "Куртка",
+      "title": "tgme_widget_message_text js-message_text\" dir=\"auto\"> слим 🪽🔤🔤🔤🔤🦋 🖤Цена: 279.000 🖤Размеры: S-XL 🖤Материал: Тедд",
+      "price": "279.000",
+      "oldPrice": "",
+      "sizes": "S-XL 🖤Материал: Тедди/плащовка Ташкент ✔️",
+      "freeShipping": false,
+      "link": "https://t.me/kkum_youu/3189"
+    },
     {
       "id": 3187,
       "images": [
@@ -3117,72 +3137,6 @@
       "sizes": "S-4XL 🖤Материал: джинсовка Ташкент ✔️",
       "freeShipping": false,
       "link": "https://t.me/kkum_youu/2418"
-    },
-    {
-      "id": 2412,
-      "images": [
-        "images/products/2412-0.jpg",
-        "images/products/2412-1.jpg",
-        "images/products/2412-2.jpg",
-        "images/products/2412-3.jpg",
-        "images/products/2412-4.jpg"
-      ],
-      "category": "Рюкзак",
-      "categoryName": "Рюкзак",
-      "title": "tgme_widget_message_text js-message_text\" dir=\"auto\"> 🪽🔤🔤🔤🔤🦋 🖤Цена: 159.000 🖤Материал: нейлон Ташкент ✔️ Доставк",
-      "price": "159.000",
-      "oldPrice": "",
-      "sizes": "",
-      "freeShipping": false,
-      "link": "https://t.me/kkum_youu/2412"
-    },
-    {
-      "id": 2408,
-      "images": [
-        "images/products/2408-0.jpg",
-        "images/products/2408-1.jpg",
-        "images/products/2408-2.jpg",
-        "images/products/2408-3.jpg"
-      ],
-      "category": "Джоггеры",
-      "categoryName": "Джоггеры",
-      "title": "tgme_widget_message_text js-message_text\" dir=\"auto\"> 🪽🔤🔤🔤🔤🦋 🖤Цена: 219.000 🖤Размеры: S-XL 🖤Материал: хлопок +",
-      "price": "219.000",
-      "oldPrice": "",
-      "sizes": "S-XL 🖤Материал: хлопок + полиэстер Ташкент ✔️",
-      "freeShipping": false,
-      "link": "https://t.me/kkum_youu/2408"
-    },
-    {
-      "id": 2406,
-      "images": [
-        "images/products/2406-0.jpg",
-        "images/products/2406-1.jpg"
-      ],
-      "category": "Футболка",
-      "categoryName": "Футболки",
-      "title": "tgme_widget_message_text js-message_text\" dir=\"auto\"> 🪽🔤🔤🔤🔤🦋 🖤Цена: 129.000 🖤Размеры: S-XL 🖤Материал: хлопок +",
-      "price": "129.000",
-      "oldPrice": "",
-      "sizes": "S-XL 🖤Материал: хлопок + полиэстер Ташкент ✔️",
-      "freeShipping": false,
-      "link": "https://t.me/kkum_youu/2406"
-    },
-    {
-      "id": 2403,
-      "images": [
-        "images/products/2403-0.jpg",
-        "images/products/2403-1.jpg",
-        "images/products/2403-2.jpg"
-      ],
-      "category": "Джортсы",
-      "categoryName": "Джортсы",
-      "title": "tgme_widget_message_text js-message_text\" dir=\"auto\"> 🪽🔤🔤🔤🔤🦋 🖤Цена: 189.000 🖤Размеры: S-3XL 🖤Материал: джинсовк",
-      "price": "189.000",
-      "oldPrice": "",
-      "sizes": "S-3XL 🖤Материал: джинсовка Ташкент ✔️",
-      "freeShipping": false,
-      "link": "https://t.me/kkum_youu/2403"
     }
   ]
 }
