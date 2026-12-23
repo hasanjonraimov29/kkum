@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-12-23T04:28:21.781Z",
+  "updatedAt": "2026-12-23T11:45:18.028Z",
   "channel": "https://t.me/kkum_youu",
   "products": [
+    {
+      "id": 3196,
+      "images": [
+        "images/products/3196-0.jpg",
+        "images/products/3196-1.jpg",
+        "images/products/3196-2.jpg"
+      ],
+      "category": "Джинсы",
+      "categoryName": "Джинсы",
+      "title": "tgme_widget_message_text js-message_text\" dir=\"auto\"> 🪽🔤🔤🔤🔤🦋 🖤Цена: 269.000 🖤Размеры: S-4XL 🖤Материал: джинсовк",
+      "price": "269.000",
+      "oldPrice": "",
+      "sizes": "S-4XL 🖤Материал: джинсовка Ташкент ✔️",
+      "freeShipping": false,
+      "link": "https://t.me/kkum_youu/3196"
+    },
     {
       "id": 3189,
       "images": [
