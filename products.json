@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2027-01-01T03:54:38.495Z",
+  "updatedAt": "2027-01-01T12:04:23.595Z",
   "channel": "https://t.me/kkum_youu",
   "products": [
+    {
+      "id": 3206,
+      "images": [
+        "images/products/3206-0.jpg",
+        "images/products/3206-1.jpg",
+        "images/products/3206-2.jpg"
+      ],
+      "category": "Джинсы",
+      "categoryName": "Джинсы",
+      "title": "tgme_widget_message_text js-message_text\" dir=\"auto\"> 🪽🔤🔤🔤🔤🦋 🖤Цена: 249.000 🖤Размеры: S-3XL 🖤Материал: джинсовк",
+      "price": "249.000",
+      "oldPrice": "",
+      "sizes": "S-3XL 🖤Материал: джинсовка Ташкент ✔️",
+      "freeShipping": false,
+      "link": "https://t.me/kkum_youu/3206"
+    },
     {
       "id": 3204,
       "images": [
@@ -3167,37 +3183,6 @@
       "sizes": "S-ХXL 🖤Материал: хлопок Ташкент ✔️",
       "freeShipping": false,
       "link": "https://t.me/kkum_youu/2423"
-    },
-    {
-      "id": 2421,
-      "images": [
-        "images/products/2421-0.jpg",
-        "images/products/2421-1.jpg"
-      ],
-      "category": "Футболка",
-      "categoryName": "Футболки",
-      "title": "tgme_widget_message_text js-message_text\" dir=\"auto\"> 🪽🔤🔤🔤🔤🦋 🖤Цена: 139.000 🖤Размеры: S-3XL 🖤Материал: хлопок +",
-      "price": "139.000",
-      "oldPrice": "",
-      "sizes": "S-3XL 🖤Материал: хлопок + полиэстер Ташкент ✔️",
-      "freeShipping": false,
-      "link": "https://t.me/kkum_youu/2421"
-    },
-    {
-      "id": 2418,
-      "images": [
-        "images/products/2418-0.jpg",
-        "images/products/2418-1.jpg",
-        "images/products/2418-2.jpg"
-      ],
-      "category": "Джинсы",
-      "categoryName": "Джинсы",
-      "title": "tgme_widget_message_text js-message_text\" dir=\"auto\"> 🪽🔤🔤🔤🔤🦋 🖤Цена: 259.000 🖤Размеры: S-4XL 🖤Материал: джинсовк",
-      "price": "259.000",
-      "oldPrice": "",
-      "sizes": "S-4XL 🖤Материал: джинсовка Ташкент ✔️",
-      "freeShipping": false,
-      "link": "https://t.me/kkum_youu/2418"
     }
   ]
 }
