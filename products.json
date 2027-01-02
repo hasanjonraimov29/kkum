@@ -1,7 +1,26 @@
 {
-  "updatedAt": "2027-01-02T01:25:43.007Z",
+  "updatedAt": "2027-01-02T08:02:09.601Z",
   "channel": "https://t.me/kkum_youu",
   "products": [
+    {
+      "id": 3209,
+      "images": [
+        "images/products/3209-0.jpg",
+        "images/products/3209-1.jpg",
+        "images/products/3209-2.jpg",
+        "images/products/3209-3.jpg",
+        "images/products/3209-4.jpg",
+        "images/products/3209-5.jpg"
+      ],
+      "category": "Шуба",
+      "categoryName": "Шуба",
+      "title": "tgme_widget_message_text js-message_text\" dir=\"auto\"> 🪽🔤🔤🔤🔤🦋 🖤Цена:299.000 🖤Размеры: S-2XL Ташкент ✔️ Доставка:",
+      "price": "299.000",
+      "oldPrice": "",
+      "sizes": "S-2XL Ташкент ✔️",
+      "freeShipping": false,
+      "link": "https://t.me/kkum_youu/3209"
+    },
     {
       "id": 3206,
       "images": [
